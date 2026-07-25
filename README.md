@@ -95,17 +95,6 @@ Since source footage is usually 16:9, vertical mode scales the video up and cent
 
 Note: vertical clips require re-encoding (cropping can't be done with a stream copy), so they take noticeably longer to generate than the default mode.
 
-## Optional: using a venv
-
-If you don't want the Python packages installed globally:
-```bash
-python -m venv venv
-venv\Scripts\activate      # Windows
-source venv/bin/activate   # Mac/Linux
-python -m pip install openai-whisper numpy
-```
-If using VS Code, select this venv as your interpreter (`Ctrl+Shift+P` → "Python: Select Interpreter") so it can resolve the imports correctly.
-
 ## What it does NOT do (yet)
 
 - No auto-captions burned into clips (Whisper already gives you the transcript with timestamps if you want to add this yourself)
